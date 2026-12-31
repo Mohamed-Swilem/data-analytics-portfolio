@@ -2,61 +2,54 @@
 
 # Data Analytics Portfolio
 
-Interactive reports and analytical projects by **Mohamed Swilam**, covering Power BI, SQL Server, Excel, and Tableau.
+Projects by **Mohamed Swilam** across Power BI, SQL Server, Excel, and Tableau. Dedicated project repositories contain their original source artifacts, project-specific READMEs, and visual documentation. Any repository pending creation is marked below.
 
-Start with the four featured Power BI projects below. Each includes the original artifact, report exports, page previews, project-specific findings, and interpretation notes.
+## Start here
 
-## Featured case studies
-
-| Project | Analytical focus | What you can review |
+| Project | What it demonstrates | Tools |
 |---|---|---|
-| [Flight Delay & Cancellation Analysis](projects/flight-delay-analysis) | Where are delays concentrated, and how do airports and carriers compare within the supplied flight dataset? | PBIX, PDF, page images, field inventory |
-| [HR Attrition & Workforce Analytics](projects/hr-workforce-analytics) | Which departments and employee segments warrant a closer look at retention and engagement? | PBIX, PDF, page images, field inventory |
-| [Olympic History & Athlete Analysis](projects/olympic-history-analysis) | How do athlete participation and medal records vary across sports, countries, and Olympic editions? | PBIX, PDF, page images, field inventory |
-| [Sales Orders & Revenue Analysis](projects/sales-performance-analysis) | Which product categories and territories dominate order activity, and how does order timing change under order, ship, and due dates? | PBIX, PDF, page images, field inventory |
+| [Flight Delay & Cancellation Analysis](https://github.com/Mohamed-Swilem/flight-delay-analysis-powerbi) | Delays, cancellations, airport and carrier comparisons | Power BI |
+| [HR Workforce & Attrition Analytics](https://github.com/Mohamed-Swilem/hr-workforce-analytics-powerbi) | Workforce composition, attrition, and employee ratings | Power BI |
+| [Olympic History & Athlete Analytics](https://github.com/Mohamed-Swilem/olympic-history-analytics-powerbi) | Athlete participation and medal records | Power BI |
+| [Sales Orders & Revenue Analytics](https://github.com/Mohamed-Swilem/sales-performance-analytics-powerbi) | Order values, categories, territories, and date roles | Power BI |
+| [Bike Buyer Analysis](https://github.com/Mohamed-Swilem/bike-buyer-analysis-excel) | Customer segments, commute distance, and purchase behavior | Excel |
+| [Nashville Housing Data Cleaning](https://github.com/Mohamed-Swilem/nashville-housing-data-cleaning-sql) | Dates, missing addresses, parsing, and duplicate detection | SQL Server |
 
 <table>
 <tr>
-<td width="50%"><a href="projects/flight-delay-analysis"><img src="projects/flight-delay-analysis/images/page-01.png" alt="Flight Delay & Cancellation Analysis" width="100%"/></a><br/><b>Flight Delay & Cancellation Analysis</b></td>
-<td width="50%"><a href="projects/hr-workforce-analytics"><img src="projects/hr-workforce-analytics/images/page-01.png" alt="HR Attrition & Workforce Analytics" width="100%"/></a><br/><b>HR Attrition & Workforce Analytics</b></td>
+<td width="50%"><a href="https://github.com/Mohamed-Swilem/flight-delay-analysis-powerbi"><img src="https://raw.githubusercontent.com/Mohamed-Swilem/flight-delay-analysis-powerbi/main/images/page-01.png" alt="Flight Delay & Cancellation Analysis" width="100%"/></a><br/>Flight Delay & Cancellation Analysis</td>
+<td width="50%"><a href="https://github.com/Mohamed-Swilem/hr-workforce-analytics-powerbi"><img src="https://raw.githubusercontent.com/Mohamed-Swilem/hr-workforce-analytics-powerbi/main/images/page-01.png" alt="HR Workforce & Attrition Analytics" width="100%"/></a><br/>HR Workforce & Attrition Analytics</td>
 </tr>
 <tr>
-<td width="50%"><a href="projects/olympic-history-analysis"><img src="projects/olympic-history-analysis/images/page-01.png" alt="Olympic History & Athlete Analysis" width="100%"/></a><br/><b>Olympic History & Athlete Analysis</b></td>
-<td width="50%"><a href="projects/sales-performance-analysis"><img src="projects/sales-performance-analysis/images/page-01.png" alt="Sales Orders & Revenue Analysis" width="100%"/></a><br/><b>Sales Orders & Revenue Analysis</b></td>
+<td width="50%"><a href="https://github.com/Mohamed-Swilem/olympic-history-analytics-powerbi"><img src="https://raw.githubusercontent.com/Mohamed-Swilem/olympic-history-analytics-powerbi/main/images/page-01.png" alt="Olympic History & Athlete Analytics" width="100%"/></a><br/>Olympic History & Athlete Analytics</td>
+<td width="50%"><a href="https://github.com/Mohamed-Swilem/sales-performance-analytics-powerbi"><img src="https://raw.githubusercontent.com/Mohamed-Swilem/sales-performance-analytics-powerbi/main/images/page-01.png" alt="Sales Orders & Revenue Analytics" width="100%"/></a><br/>Sales Orders & Revenue Analytics</td>
 </tr>
 </table>
 
-## Supporting projects
+## All project repositories
 
-| Project | Tool | Current scope |
+| Project | Tool | Scope |
 |---|---|---|
-| [Superstore Sales & Returns Analysis](projects/tableau-superstore-analysis) | Tableau | Supporting |
-| [Titanic Passenger & Survival Analysis](projects/titanic-excel-analysis) | Excel | Supporting |
-| [Sales Model Exploration](projects/sales-model-exploration) | Power BI | Supporting |
-| [Personal Finance: Income & Expenses](projects/personal-finance-analysis) | Power BI | Supporting |
-| [Healthcare Billing Analysis](projects/healthcare-billing-analysis) | Power BI | In progress |
-| [Patient Operations KPI Prototype](projects/patient-kpi-prototype) | Power BI | In progress |
-| [Nashville Housing Data Cleaning](projects/nashville-housing-cleaning) | SQL Server | Original scripts with review notes |
-| [COVID Data Exploration in SQL Server](projects/covid-sql-exploration) | SQL Server | Original scripts with review notes |
+| [Flight Delay & Cancellation Analysis](https://github.com/Mohamed-Swilem/flight-delay-analysis-powerbi) | Power BI | Featured |
+| [HR Workforce & Attrition Analytics](https://github.com/Mohamed-Swilem/hr-workforce-analytics-powerbi) | Power BI | Featured |
+| [Olympic History & Athlete Analytics](https://github.com/Mohamed-Swilem/olympic-history-analytics-powerbi) | Power BI | Featured |
+| [Sales Orders & Revenue Analytics](https://github.com/Mohamed-Swilem/sales-performance-analytics-powerbi) | Power BI | Featured |
+| [Superstore Sales & Returns Analysis](https://github.com/Mohamed-Swilem/superstore-sales-returns-tableau) | Tableau | Worksheet analysis |
+| [Titanic Passenger & Survival Analysis](https://github.com/Mohamed-Swilem/titanic-survival-analysis-excel) | Excel | Supporting |
+| [Dimensional Sales Reporting](https://github.com/Mohamed-Swilem/sales-data-model-powerbi) | Power BI | Supporting |
+| [Personal Finance: Income & Expenses](https://github.com/Mohamed-Swilem/personal-finance-dashboard-powerbi) | Power BI | Supporting |
+| [Healthcare Billing Analytics](https://github.com/Mohamed-Swilem/healthcare-billing-analytics-powerbi) | Power BI | In progress |
+| Patient Operations KPI Prototype (repository creation pending) | Power BI | Prototype |
+| [Nashville Housing Data Cleaning](https://github.com/Mohamed-Swilem/nashville-housing-data-cleaning-sql) | SQL Server | SQL project |
+| [COVID-19 Data Exploration in SQL](https://github.com/Mohamed-Swilem/covid19-data-exploration-sql) | SQL Server | SQL project |
+| [Bike Buyer Analysis](https://github.com/Mohamed-Swilem/bike-buyer-analysis-excel) | Excel | Featured |
+| [Sales & Service-Level Analysis](https://github.com/Mohamed-Swilem/sales-service-level-analysis-excel) | Excel | Supporting |
 
-## Additional Excel repositories
+## Reviewing the work
 
-- [Bike Buyer Analysis](https://github.com/Mohamed-Swilem/Excel-Project): customer demographics, commute distance, purchase behavior, and PivotTables.
-- [Sales & Service-Level Analysis](https://github.com/Mohamed-Swilem/Excel-Project2): customer and product segments, quantities, profit, and service levels.
+Open a project README to find the analytical question, original artifact, observations, interpretation notes, and next improvements. Original Power BI exports and Tableau worksheet thumbnails are labeled. Project structure diagrams explain report pages, workbook sheets, or SQL steps; they are not dashboard screenshots.
 
-## How to use this repository
-
-- **Browse:** open a project README and its PNG/PDF preview. Desktop software is unnecessary for static review.
-- **Inspect Power BI:** download a PBIX and open it in Power BI Desktop. Source refresh may need the original environment.
-- **Inspect Tableau:** open the packaged TWBX or review the extracted TWB and calculated fields.
-- **Inspect Excel:** open the workbook in desktop Excel; the Titanic project includes a validation script.
-- **Inspect SQL:** read the scripts and their project-specific execution notes. Original databases are not included.
-
-## Evidence & scope
-
-Displayed values are attributed to their supplied report exports. They are not claimed as audited business results or employer outcomes. The report-inventory JSON files expose visual field references; they do not reconstruct DAX definitions, Power Query steps, or model relationships.
-
-Data-source attribution is incomplete for several projects. The project READMEs call out missing provenance, refresh dependencies, and unfinished work. See [the metric guide](docs/metric-guide.md) for the key distinctions behind the headline values.
+Power BI refresh may need the original source environment. SQL source databases are not bundled. Prototypes and reports in development are labeled so their current scope is clear.
 
 ## Contact
 
