@@ -1,0 +1,62 @@
+{
+  "source_file": "Sales Dashboard.pbix",
+  "extraction_scope": "Report/Layout visual references only; not model schema or measure formulas.",
+  "pages": [
+    {
+      "name": "Home",
+      "fields": [],
+      "visual_types": [
+        "pageNavigator",
+        "image"
+      ],
+      "text": []
+    },
+    {
+      "name": "Dashboard",
+      "fields": [
+        "DimOrderDates.Month Name",
+        "DimOrderDates.Year",
+        "DimProducts.ProductCategory",
+        "DimStatuses.Status",
+        "DimTerritories.Territory",
+        "FactSales.SalesPersonID",
+        "Measures (2).# Order",
+        "Measures (2).# Order Details",
+        "Measures (2).SubTotal Amount",
+        "Measures (2).Total Due",
+        "Measures (2).Total Freight",
+        "Measures (2).Total Tax",
+        "Sum(FactSales.LineTotal)"
+      ],
+      "visual_types": [
+        "slicer",
+        "donutChart",
+        "donutChart",
+        "donutChart",
+        "lineChart",
+        "barChart",
+        "clusteredColumnChart",
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "textbox",
+        "pageNavigator",
+        "actionButton",
+        "image",
+        "group",
+        "shape",
+        "slicer",
+        "slicer",
+        "slicer",
+        "textbox",
+        "shape",
+        "actionButton",
+        "actionButton"
+      ],
+      "text": []
+    }
+  ]
+}

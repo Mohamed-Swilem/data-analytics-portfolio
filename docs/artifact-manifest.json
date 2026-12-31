@@ -1,0 +1,82 @@
+[
+  {
+    "path": "projects/flight-delay-analysis/artifacts/Delayed Flights.pbix",
+    "bytes": 42249726,
+    "sha256": "b72a41bc0f44671e7d5b70c0cf02f0acb5b9a067529acbf40150a926337961fd"
+  },
+  {
+    "path": "projects/flight-delay-analysis/artifacts/Delayed Flights.pdf",
+    "bytes": 685292,
+    "sha256": "6dd6826e2ae324d82dea3271e1bfb118750a6eff05bc7d9109cbc3da5b4c64e0"
+  },
+  {
+    "path": "projects/hr-workforce-analytics/artifacts/HR DashBoard.pbix",
+    "bytes": 10925007,
+    "sha256": "a5df9715e36a423719128165d7819d05b06d0bf0f6311e96bf1fef66c52e3871"
+  },
+  {
+    "path": "projects/hr-workforce-analytics/artifacts/HR DashBoard Dark.pdf",
+    "bytes": 385524,
+    "sha256": "bd84fe9d42e52df447b213eee53145e856647241305b23182ab212f577c2f8d0"
+  },
+  {
+    "path": "projects/hr-workforce-analytics/artifacts/HR DashBoard night.pdf",
+    "bytes": 431027,
+    "sha256": "eeda54cafebb28bc511062d399264c9d2682447e72089d6ca8d33520cba9f1e5"
+  },
+  {
+    "path": "projects/olympic-history-analysis/artifacts/Olympic Dashboard.pbix",
+    "bytes": 6685328,
+    "sha256": "426a79c32b689601aace09a4bcb90274365fff07568d09f70664f9ef6b32d969"
+  },
+  {
+    "path": "projects/olympic-history-analysis/artifacts/Olympic Dashboard.pdf",
+    "bytes": 725664,
+    "sha256": "43f4c6e284bbbe009774a3f877149ae5354498750311f9233390a76c72fd2f69"
+  },
+  {
+    "path": "projects/sales-performance-analysis/artifacts/Sales2Dashboard.pbix",
+    "bytes": 4935875,
+    "sha256": "bf564579febd55c13e5d77b557ef56d38b67c5c8f24570f4d0c5c46b81ef96d2"
+  },
+  {
+    "path": "projects/sales-performance-analysis/artifacts/Sales2Dashboard.pdf",
+    "bytes": 674071,
+    "sha256": "0d3c21b437b71b6b1ddc10c914867322ee31400189d86a002c8de9762dcdc2db"
+  },
+  {
+    "path": "projects/tableau-superstore-analysis/artifacts/Sales Task.twbx",
+    "bytes": 1203586,
+    "sha256": "98bee6e840b3f7e69b156b6c9766254c0f9db12888000d9f06ed9d7e6cdacd1d"
+  },
+  {
+    "path": "projects/titanic-excel-analysis/artifacts/Titanic Dashboard BY Mohamed Swilam.xlsx",
+    "bytes": 329578,
+    "sha256": "d1365dc8e655a681f0bea78b4fa1f2aaafa6179229d49debdeb7930e91b8284b"
+  },
+  {
+    "path": "projects/titanic-excel-analysis/artifacts/Titanic Dashboard BY Mohamed Swilam.pdf",
+    "bytes": 65317,
+    "sha256": "b968513edd25431ca967fb6df9f69d7901437b08d8b2ffef06f8ae8815848a71"
+  },
+  {
+    "path": "projects/sales-model-exploration/artifacts/Sales Dashboard.pbix",
+    "bytes": 7795718,
+    "sha256": "3343f4a7335fd8d733e11e3834e2d5cad991a8bb73fe33703a967eb919ce5661"
+  },
+  {
+    "path": "projects/personal-finance-analysis/artifacts/Personal Finance Dashboard.pbix",
+    "bytes": 557641,
+    "sha256": "541f2a12fa6549b0521aad173e8219c949f2a307a3d95180ba50c55838ea35ba"
+  },
+  {
+    "path": "projects/healthcare-billing-analysis/artifacts/Healthcare Dashboard.pbix",
+    "bytes": 326125,
+    "sha256": "8ffcb81190d673fc3a8240fea2d275fadf5a6d7566034e235ac08bec29820adb"
+  },
+  {
+    "path": "projects/patient-kpi-prototype/artifacts/Patient Dashboard.pbix",
+    "bytes": 3162204,
+    "sha256": "47f9be7d99d54c1d87ee0a8036ea08be06da8a160d296c299a1ea8fd7e5504cc"
+  }
+]

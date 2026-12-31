@@ -1,0 +1,84 @@
+{
+  "source_file": "Personal Finance Dashboard.pbix",
+  "extraction_scope": "Report/Layout visual references only; not model schema or measure formulas.",
+  "pages": [
+    {
+      "name": "Income",
+      "fields": [
+        "All Measues.Available Balace",
+        "All Measues.Guage Caption",
+        "All Measues.Main Income",
+        "All Measues.Saving",
+        "All Measues.Side Income",
+        "All Measues.Total Expenses",
+        "All Measues.Total Income",
+        "All Measues.Total Income Target",
+        "Main Data.Category",
+        "Main Data.Main Type",
+        "Main Data.Month",
+        "Main Data.Sub-category",
+        "Sum(Main Data.Amount)"
+      ],
+      "visual_types": [
+        "card",
+        "card",
+        "card",
+        "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+        "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+        "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+        "advancedSlicerVisual",
+        "gauge",
+        "card",
+        "lineChart",
+        "clusteredColumnChart",
+        "card",
+        "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+        "textbox",
+        "advancedSlicerVisual",
+        "shape",
+        "shape",
+        "shape",
+        "shape",
+        "donutChart",
+        "image",
+        "shape",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "actionButton",
+        "actionButton",
+        "actionButton",
+        "image",
+        "image"
+      ],
+      "text": []
+    },
+    {
+      "name": "Expense",
+      "fields": [
+        "All Measues.Housing Exp",
+        "All Measues.Personal",
+        "All Measues.Total Amount",
+        "All Measues.Total Expenses",
+        "All Measues.Transport",
+        "All Measues.Unpaid dapt",
+        "Main Data.Category",
+        "Main Data.Main Type",
+        "Main Data.Month",
+        "Main Data.Sub-category"
+      ],
+      "visual_types": [
+        "card",
+        "slicer",
+        "card",
+        "card",
+        "card",
+        "lineChart",
+        "clusteredColumnChart"
+      ],
+      "text": []
+    }
+  ]
+}

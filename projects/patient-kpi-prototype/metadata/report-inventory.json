@@ -1,0 +1,30 @@
+{
+  "source_file": "Patient Dashboard.pbix",
+  "extraction_scope": "Report/Layout visual references only; not model schema or measure formulas.",
+  "pages": [
+    {
+      "name": "Page 1",
+      "fields": [
+        "Dax Measures.Average Encounter Duration",
+        "Dax Measures.Average Patient Age",
+        "Dax Measures.Encounter Cost per Patient",
+        "Dax Measures.Mortality Rate",
+        "Dax Measures.Payer Coverage Percentage",
+        "Dax Measures.Total Encounters",
+        "Dax Measures.Total Patients",
+        "Dax Measures.Total Revenue"
+      ],
+      "visual_types": [
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "card"
+      ],
+      "text": []
+    }
+  ]
+}

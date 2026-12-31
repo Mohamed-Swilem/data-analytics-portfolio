@@ -1,0 +1,77 @@
+{
+  "source_file": "Sales2Dashboard.pbix",
+  "extraction_scope": "Report/Layout visual references only; not model schema or measure formulas.",
+  "pages": [
+    {
+      "name": "Home",
+      "fields": [
+        "DaxMeasures.# Order",
+        "DaxMeasures.Order by DueDtae",
+        "DaxMeasures.Order by OrderDtae",
+        "DaxMeasures.Order by ShipDtae",
+        "DaxMeasures.Sub Total",
+        "DaxMeasures.TotalDue",
+        "DaxMeasures.TotalFreight",
+        "DaxMeasures.TotalTax",
+        "DimDates.Date.Variation.Date Hierarchy.Day",
+        "DimDates.Date.Variation.Date Hierarchy.Month",
+        "DimDates.Date.Variation.Date Hierarchy.Year",
+        "DimDates.Year",
+        "Sum(vw_FactOrderDetails.OrderQty)",
+        "vw_DimProducts.Category",
+        "vw_DimStatuses.Status",
+        "vw_DimTerritories.Group",
+        "vw_DimTerritories.Territory"
+      ],
+      "visual_types": [
+        "card",
+        "card",
+        "card",
+        "card",
+        "card",
+        "barChart",
+        "advancedSlicerVisual",
+        "lineChart",
+        "clusteredColumnChart",
+        "clusteredColumnChart",
+        "actionButton",
+        "actionButton",
+        "advancedSlicerVisual",
+        "shape",
+        "textSearchSlicerF85E2E78BE4A4D7D9F99ED75B5D71C85",
+        "image",
+        "image",
+        "image",
+        "textbox",
+        "shape",
+        "shape",
+        "shape",
+        "textbox",
+        "group",
+        "image",
+        "slicer",
+        "slicer",
+        "slicer",
+        "shape",
+        "image",
+        "image"
+      ],
+      "text": []
+    },
+    {
+      "name": "Details",
+      "fields": [
+        "DaxMeasures.# Order",
+        "DaxMeasures.TotalDue",
+        "DimDates.Date.Variation.Date Hierarchy.Day",
+        "DimDates.Date.Variation.Date Hierarchy.Month",
+        "Min(vw_DimTerritories.Territory)"
+      ],
+      "visual_types": [
+        "pivotTable",
+        "actionButton"
+      ],
+      "text": []
+    }
+  ]
+}

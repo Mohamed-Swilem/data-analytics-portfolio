@@ -1,0 +1,98 @@
+{
+  "source_file": "Healthcare Dashboard.pbix",
+  "extraction_scope": "Report/Layout visual references only; not model schema or measure formulas.",
+  "pages": [
+    {
+      "name": "Page 1",
+      "fields": [
+        "visits.Date of Visit.Variation.Date Hierarchy.Year"
+      ],
+      "visual_types": [
+        "tableEx"
+      ],
+      "text": []
+    },
+    {
+      "name": "Page 2",
+      "fields": [
+        "Dax Measure.Blank Measure",
+        "Dax Measure.Out-of-Pocket",
+        "Dax Measure.Total Billing Amount",
+        "Dax Measure.Total Insurance Covered",
+        "Dax Measure.Total Medication Cost",
+        "Dax Measure.Total Room Charges",
+        "Dax Measure.Total Treatment Cost",
+        "Patient Location Switch .Patient Location Switch ",
+        "cities.City",
+        "departments.Department",
+        "diagnoses.Diagnosis",
+        "procedures.Procedure",
+        "visits.Service Type"
+      ],
+      "visual_types": [
+        "cardVisual",
+        "map",
+        "advancedSlicerVisual",
+        "clusteredColumnChart",
+        "hundredPercentStackedBarChart",
+        "clusteredBarChart"
+      ],
+      "text": []
+    },
+    {
+      "name": "Page 3",
+      "fields": [
+        "Date Table.Month",
+        "Date Table.Qtr",
+        "Date Table.Year",
+        "Dax Measure.Blank Measure",
+        "Dax Measure.Out-of-Pocket",
+        "Dax Measure.Total Billing Amount",
+        "Dax Measure.Total Insurance Covered",
+        "Dax Measure.Total Medication Cost",
+        "Dax Measure.Total Room Charges",
+        "Dax Measure.Total Treatment Cost",
+        "Patient Location Switch .Patient Location Switch ",
+        "cities.City",
+        "departments.Department",
+        "diagnoses.Diagnosis",
+        "patients.Race",
+        "procedures.Procedure",
+        "visits.Service Type"
+      ],
+      "visual_types": [
+        "shape",
+        "clusteredBarChart",
+        "shape",
+        "shape",
+        "shape",
+        "hundredPercentStackedBarChart",
+        "clusteredColumnChart",
+        "shape",
+        "map",
+        "shape",
+        "shape",
+        "advancedSlicerVisual",
+        "cardVisual",
+        "textbox",
+        "group",
+        "shape",
+        "textbox",
+        "advancedSlicerVisual",
+        "slicer",
+        "shape",
+        "shape",
+        "group",
+        "actionButton",
+        "actionButton"
+      ],
+      "text": []
+    },
+    {
+      "name": "Page 4",
+      "fields": [],
+      "visual_types": [],
+      "text": []
+    }
+  ]
+}

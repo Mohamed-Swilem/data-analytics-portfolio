@@ -1,0 +1,95 @@
+{
+  "source_workbook": "Titanic Dashboard BY Mohamed Swilam.xlsx",
+  "source_sheet": "Titanic ",
+  "included_rows_rule": "PassengerId is not empty; formatted blank rows excluded",
+  "passengers": 891,
+  "unique_passenger_ids": 891,
+  "survived": 342,
+  "did_not_survive": 549,
+  "survival_rate_percent": 38.3838,
+  "missing_values": {
+    "Age": 177,
+    "Cabin": 687,
+    "Embarked": 2,
+    "Fare": 0
+  },
+  "age_category_for_missing_age": {
+    "Child": 177
+  },
+  "survival_by_segment": {
+    "Pclass": {
+      "1": {
+        "passengers": 216,
+        "survived": 136,
+        "survival_rate_percent": 62.963
+      },
+      "2": {
+        "passengers": 184,
+        "survived": 87,
+        "survival_rate_percent": 47.2826
+      },
+      "3": {
+        "passengers": 491,
+        "survived": 119,
+        "survival_rate_percent": 24.2363
+      }
+    },
+    "Sex": {
+      "female": {
+        "passengers": 314,
+        "survived": 233,
+        "survival_rate_percent": 74.2038
+      },
+      "male": {
+        "passengers": 577,
+        "survived": 109,
+        "survival_rate_percent": 18.8908
+      }
+    },
+    "Age Category": {
+      "Adult": {
+        "passengers": 177,
+        "survived": 71,
+        "survival_rate_percent": 40.113
+      },
+      "Child": {
+        "passengers": 290,
+        "survived": 113,
+        "survival_rate_percent": 38.9655
+      },
+      "Senior": {
+        "passengers": 40,
+        "survived": 12,
+        "survival_rate_percent": 30.0
+      },
+      "Young Adult": {
+        "passengers": 384,
+        "survived": 146,
+        "survival_rate_percent": 38.0208
+      }
+    },
+    "Embarked": {
+      "(missing)": {
+        "passengers": 2,
+        "survived": 2,
+        "survival_rate_percent": 100.0
+      },
+      "C": {
+        "passengers": 168,
+        "survived": 93,
+        "survival_rate_percent": 55.3571
+      },
+      "Q": {
+        "passengers": 77,
+        "survived": 30,
+        "survival_rate_percent": 38.961
+      },
+      "S": {
+        "passengers": 644,
+        "survived": 217,
+        "survival_rate_percent": 33.6957
+      }
+    }
+  },
+  "scope": "Supplied passenger sample only; descriptive associations, not causal effects."
+}
